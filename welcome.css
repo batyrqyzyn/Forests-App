@@ -1,0 +1,107 @@
+body{
+  margin:0;
+  font-family: Arial, sans-serif;
+background: linear-gradient(135deg, #cfe3b2, #9fbe88, #6e996a);
+}
+
+/* MAIN LAYOUT */
+.body-elements{
+  display:flex;
+  justify-content: space-between;
+  align-items: center;
+  width:90%;
+  height:100vh;
+  margin:0 auto;
+}
+
+/* LEFT SIDE */
+.beforecontainers{
+  width:50%;
+  display:flex;
+  flex-direction: column;
+  gap:20px;
+}
+
+.icon{
+  width:130px;
+}
+
+.welcome{
+  color:#39473e;
+  font-weight:900;
+  font-size:50px;
+  margin-bottom:0;
+ font-family: "Poppins", sans-serif;
+}
+
+.welcomeptext{
+  margin:10px 0;
+  color:#3f7f5f;
+  font-size:20px;
+}
+
+.textwithbutton{
+  max-width:500px;
+  font-size:18px;
+  display:flex;
+  flex-direction: column;
+  gap:15px;
+  color:#4c5a52;
+}
+
+a{
+  text-decoration: none;
+  color:white;
+}
+.getstarted{
+  justify-content: center;
+  width:150px;
+  height:45px;
+  border-radius:10px;
+background: linear-gradient(90deg, #3f7f5f, #5fa37e);
+color:white;
+  border:none;
+  cursor:pointer;
+  font-weight:bold;
+}
+
+.numbers{
+  display:flex;
+  gap:30px;
+  font-size:18px;
+  color:#3f7f5f;
+}
+
+.activevolunters,
+.cleanupdons,
+.trashcollected{
+  color:#5f6d65;
+  text-align:center;
+}
+
+/* RIGHT SIDE */
+.for-containers{
+  width:40%;
+  display:grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap:20px;
+}
+
+.card{
+  padding:15px;
+  height:200px;
+  background:white;
+  border-radius:12px;
+  display:flex;
+  flex-direction: column;
+  justify-content:center;
+  gap:10px;
+}
+
+.card img{
+  width:70px;
+}
+
+p{
+  margin:0;
+}
